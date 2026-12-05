@@ -1,0 +1,7 @@
+# preprocessed copies of the Bee-Nav images (rebuilt automatically)
+cache/
+sample_w*.png
+
+__pycache__/
+*.pyc
+.venv/

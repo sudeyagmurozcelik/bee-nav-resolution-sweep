@@ -1,0 +1,17 @@
+{
+  "train": "data\\train\\cyberzoo_rich_learning",
+  "test": "data\\test\\cyberzoo_rich_homing_synced",
+  "net": "small",
+  "n_params": 868,
+  "n_train": 43,
+  "train_blur": null,
+  "downsample_axis": "height",
+  "test_rotations": 12,
+  "n_test": 92,
+  "lha_radius_m": 3.4360215993922885,
+  "steps": 7740,
+  "gt": "mocap",
+  "wind_correction": false,
+  "color_aug": true,
+  "device": "cpu"
+}

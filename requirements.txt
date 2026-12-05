@@ -1,0 +1,9 @@
+torch
+torchvision
+opencv-python>=4.8,<5
+pandas
+numpy
+pillow
+pyyaml
+tqdm
+matplotlib
