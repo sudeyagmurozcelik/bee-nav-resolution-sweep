@@ -27,8 +27,7 @@ LABELS = {"inside": "Inside learned homing area",
           "outside": "Outside learned homing area",
           "all": "All homing images"}
 
-# Leave empty until the values are checked against a source (e.g. Land 1997, Annu. Rev. Entomol. 42:147).
-# Example once verified: EYE_REFS = [(1.7, "≈ honeybee eye"), (5.0, "≈ fruit-fly eye")]
+# Optional reference lines: (degrees per pixel, label)
 EYE_REFS = []
 
 PLATEAU_TOL_DEG = 3     # widths whose median is within this of the best one form the "plateau"

@@ -2,7 +2,7 @@
 
 How much image resolution does the Bee-Nav homing network need?
 
-[Bee-Nav](https://github.com/tudelft/Bee-Nav) (Ou et al., *Nature* 653, 2026) trains an 868-parameter CNN that predicts the direction home from a single 1800 x 192 panorama. I retrained this network from scratch at eight panorama widths, from 1800 px down to 14 px, on the indoor CyberZoo dataset (43 training images, 92 test images with motion-capture ground truth), and measured the error in the predicted home direction.
+[Bee-Nav](https://github.com/tudelft/Bee-Nav) ([Ou et al., *Nature* 653, 2026](https://www.nature.com/articles/s41586-026-10461-3)) trains an 868-parameter CNN that predicts the direction home from a single 1800 x 192 panorama. I retrained this network from scratch at eight panorama widths, from 1800 px down to 14 px, on the indoor CyberZoo dataset (43 training images, 92 test images with motion-capture ground truth), and measured the error in the predicted home direction.
 
 ![Results](results/sweep_rot/figure_resolution_frontier.png)
 
@@ -45,11 +45,13 @@ The scripts import code from the Bee-Nav repository and must be run from its `ho
 
 ```
 git clone https://github.com/tudelft/Bee-Nav.git
+git clone https://github.com/sudeyagmurozcelik/bee-nav-resolution-sweep.git
+pip install -r bee-nav-resolution-sweep/requirements.txt
+cp bee-nav-resolution-sweep/scripts/*.py Bee-Nav/robot_network_training/home-learning_laptop/
 cd Bee-Nav/robot_network_training/home-learning_laptop
-pip install -r requirements.txt
 ```
 
-Copy the files from `scripts/` and `requirements.txt` into that folder. Download the CyberZoo data linked in the Bee-Nav README and put `cyberzoo_rich_learning` in `data/train/`, `cyberzoo_rich_homing_synced` in `data/test/`, and the CyberZoo `mask.pkl` in `utils/`.
+Download the robot training data (link in `robot_network_training/README.md` of Bee-Nav) and put `cyberzoo_rich_learning` in `data/train/`, `cyberzoo_rich_homing_synced` in `data/test/`, and the CyberZoo `mask.pkl` in `utils/`.
 
 ```
 # main sweep, 8 widths x 5 seeds
